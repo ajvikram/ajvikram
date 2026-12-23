@@ -9,6 +9,7 @@ I build developer tools that make AI coding agents cheaper to run and easier to 
 - [forge](https://github.com/ajvikram/forge): a local-first coding agent with a policy check on every tool call
 
 ### Contributing
+- [Open Rattle](https://github.com/openrattleorg/rattle/pull/1537): added a client so servers can call AI models, with streaming
 - [Open Rattle](https://github.com/openrattleorg/rattle/pull/1140): the compiler now refuses a constant or literal in a clause's pattern
 - [claude-mem](https://github.com/thedotmack/claude-mem/pull/7705): fixed leftover reasoning text from OpenAI-compatible models
 

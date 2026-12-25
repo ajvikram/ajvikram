@@ -3,6 +3,7 @@
 I build developer tools that make AI coding agents cheaper to run and easier to review.
 
 ### Building
+- [Caught](https://github.com/ajvikram/caught): a browser add-on that shows which trackers a site still calls after you click "Reject all"
 - [TokenSlayer](https://github.com/ajvikram/TokenSlayer): gives Copilot a compact map of your code instead of raw files
 - [untangle](https://github.com/ajvikram/untangle): splits tangled AI-generated diffs into small, reviewable PRs
 - [spendbench](https://github.com/ajvikram/spendbench): measures what a coding agent costs per solved task

@@ -15,6 +15,7 @@ Fixes and features sent to projects I use:
 - [OpenTelemetry Rust](https://github.com/open-telemetry/opentelemetry-rust/pull/3937): accept the RATE_LIMITING strategy in the Jaeger remote sampler
 - [vLLM](https://github.com/vllm-project/vllm/pull/79053): pass add_special_tokens through the benchmark /tokenize path
 - [Kubernetes cloud-provider-azure](https://github.com/kubernetes-sigs/cloud-provider-azure/pull/11596): preserve reused node-IP mapping on node removal
+- [Kubernetes inference-perf](https://github.com/kubernetes-sigs/inference-perf/pull/1358): return None for non-finite metric values so Prometheus reports stay valid JSON
 - [Argo CD](https://github.com/argoproj/argo-cd/pull/32046): quote command arguments in exec logs and errors
 - [Qdrant](https://github.com/qdrant/qdrant/pull/12444): stop answering UUID string matches from numeric indexes
 - [MCP Rust SDK](https://github.com/modelcontextprotocol/rust-sdk/pull/1805): accept resource updates for sub-resources
